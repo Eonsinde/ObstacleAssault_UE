@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\Users\\Tise\\Documents\\Unreal Projects\\ObstacleAssault\\Source\\ObstacleAssault\\ObstacleAssault.Build.cs",
+		"C:\\Users\\Tise\\Documents\\Unreal Projects\\ObstacleAssault\\Source\\ObstacleAssault.Target.cs",
+		"C:\\Users\\Tise\\Documents\\Unreal Projects\\ObstacleAssault\\Source\\ObstacleAssaultEditor.Target.cs"
+	],
+	"EngineVersion": "5.6.1"
+}
